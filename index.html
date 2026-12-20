@@ -99,6 +99,21 @@
 .featured-card .featured-meta{font-size:10px;color:var(--muted);margin:0 2px}
 @media(max-width:650px){.featured-section{width:calc(100% - 32px);margin:18px auto 38px}.featured-row{gap:11px}.featured-card{flex-basis:132px}.featured-head h2{font-size:22px}}
 
+
+/* Subtle Christmas festival touch — seasonal decoration only */
+body::before{
+ content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:30;pointer-events:none;
+ background:linear-gradient(90deg,#176b3a 0%,#f5f1df 48%,#b51f32 100%);
+}
+.nav .brand::after{
+ content:"🎄";font-size:14px;margin-left:3px;vertical-align:middle;
+}
+body::after{
+ content:"❄  ✦  ❄";position:fixed;right:18px;top:88px;z-index:3;
+ color:#fff4d6;opacity:.22;font-size:19px;letter-spacing:7px;
+ pointer-events:none;text-shadow:0 0 12px #d9f2ff;
+}
+
 </style>
 
 <script type="application/ld+json">
@@ -172,3 +187,4 @@ function closeModal(){modal.classList.remove('show')}document.getElementById('cl
 const TELEGRAM_URL='https://t.me/mainssmovies';function telegram(){if(TELEGRAM_URL)window.open(TELEGRAM_URL,'_blank','noopener');else alert('Add your public SS ALL MOVIES Telegram channel link to the TELEGRAM_URL setting in this file.')};document.getElementById('telegramTop').onclick=telegram;const heroTelegram=document.getElementById('telegramHero');if(heroTelegram)heroTelegram.onclick=telegram;renderFeatured();render();
 </script>
 </body></html>
+
